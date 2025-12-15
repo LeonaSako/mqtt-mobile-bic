@@ -1,6 +1,9 @@
 {
   "extends": "expo/tsconfig.base",
   "compilerOptions": {
+    "baseUrl": ".", 
+    "typeRoots": ["./types", "./node_modules/@types"],
+    "esModuleInterop": true,
     "strict": true,
     "paths": {
       "@/*": [
